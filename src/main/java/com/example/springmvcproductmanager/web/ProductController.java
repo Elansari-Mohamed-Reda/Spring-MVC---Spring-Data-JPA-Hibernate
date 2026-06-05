@@ -32,7 +32,7 @@ public class ProductController {
 
     @GetMapping("/")
     public String home() {
-        return "redirect:/user/index";
+        return "redirect:/index";
     }
 
     @GetMapping("/delete")
